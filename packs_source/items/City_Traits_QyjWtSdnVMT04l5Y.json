@@ -1,0 +1,157 @@
+{
+  "name": "City Traits",
+  "type": "talent",
+  "img": "modules/wfrp4e-core/icons/talents/talent.png",
+  "effects": [
+    {
+      "name": "City Traits",
+      "img": "modules/wfrp4e-core/icons/talents/talent.png",
+      "_id": "mfLcxqyu7cRDMg2k",
+      "type": "base",
+      "system": {
+        "transferData": {
+          "type": "document",
+          "originalType": "document",
+          "documentType": "Actor",
+          "avoidTest": {
+            "value": "none",
+            "opposed": false,
+            "prevention": true,
+            "reversed": false
+          },
+          "testIndependent": false,
+          "equipTransfer": false,
+          "selfOnly": false,
+          "prompt": false,
+          "area": {
+            "shape": {
+              "color": null,
+              "type": "circle",
+              "angle": 60,
+              "curvature": "round",
+              "base": {
+                "width": 1,
+                "height": 1,
+                "hole": false,
+                "shape": 4,
+                "type": "token"
+              }
+            },
+            "keep": false,
+            "aura": {
+              "transferred": false,
+              "render": false,
+              "visibility": 0
+            },
+            "duration": "sustained"
+          },
+          "zone": {
+            "type": "zone",
+            "transferred": false,
+            "traits": {},
+            "skipImmediateOnPlacement": false,
+            "keep": false
+          }
+        },
+        "itemTargetData": {
+          "ids": [],
+          "allItems": false
+        },
+        "scriptData": [],
+        "zone": {
+          "type": "zone",
+          "traits": {},
+          "skipImmediateOnPlacement": false
+        },
+        "sourceData": {
+          "test": {}
+        },
+        "condition": {
+          "numbered": false
+        },
+        "changes": []
+      },
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {
+        "wfrp4e": {
+          "manualEffectKeys": false,
+          "applicationData": {},
+          "scriptData": [],
+          "_legacyData": {}
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "wfrp4e",
+        "systemVersion": "10.1.2",
+        "createdTime": 1795424451715,
+        "modifiedTime": 1795424451715,
+        "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!items.effects!QyjWtSdnVMT04l5Y.mfLcxqyu7cRDMg2k"
+    }
+  ],
+  "flags": {
+    "artantares-tilea": {
+      "cityTraitsChooser": true
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p class=\"p2\"><strong>City State Traits:</strong><span class=\"Apple-converted-space\"><strong> </strong></span></p><p class=\"p2\">• <strong>Remas: </strong>Dealmaker or Warrior Born</p><p class=\"p2\">• <strong>Luccini: </strong>Fisherman or Suave</p><p class=\"p2\">• <strong>Trantio: </strong>Tradesman (Stonemason or Carpenter) or Savvy</p><p class=\"p2\">• <strong>Pavona: </strong>Tradesman (Poisoner) or Suave</p><p class=\"p2\">• <strong>Verezzo: </strong>Mimic or Luck</p><p class=\"p2\">• <strong>Sartosa: </strong>Old Salt or Sea Legs</p><p class=\"p2\">• <strong>Miragliano: </strong>Resistence (Disease) or Marksman</p><p class=\"p2\">• <strong>Tobaro: </strong>Night Vision or Very Resilient</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "max": {
+      "value": "1"
+    },
+    "advances": {
+      "value": 1,
+      "force": false
+    },
+    "career": {
+      "value": ""
+    },
+    "tests": {
+      "value": ""
+    }
+  },
+  "_stats": {
+    "systemId": "wfrp4e",
+    "systemVersion": "10.1.2",
+    "coreVersion": "14.369",
+    "createdTime": 1795424451715,
+    "modifiedTime": 1795424451715,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": "2IDQaBUL186cqyzz",
+  "_id": "QyjWtSdnVMT04l5Y",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "sort": 0,
+  "_key": "!items!QyjWtSdnVMT04l5Y"
+}
