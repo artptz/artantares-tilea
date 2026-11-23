@@ -40,5 +40,5 @@ Hooks.once("init", () => {
   // -- Merge nel config di sistema --------------------------------------
 
   foundry.utils.mergeObject(game.wfrp4e.config, config);
-  console.log("antares-tilea | Tilea's lores registered");
+  console.log("Antares Tilea | Tilea's lores registered");
 });

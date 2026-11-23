@@ -17,7 +17,8 @@
   "esmodules": [
     "./scripts/init.js",
     "./scripts/lores.js",
-    "./scripts/city-traits.js"
+    "./scripts/city-traits.js",
+    "./scripts/subspecies.js"
   ],
   "packs": [
     {
