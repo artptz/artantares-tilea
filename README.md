@@ -31,7 +31,8 @@ The module can also be installed by downloading a release from the [GitHub Relea
 
 ## Version log
 
-- **0.1.0** — Initial module content for Tilea, including compendia, scenes, tables, custom lores, and the Tilean subspecies.
+- **0.1.0** — Initialized version with compendia, scenes, tables, custom lores
+- **0.1.1** — Added tilean subspecies and city state traits
 
 ## Authors & references
 
