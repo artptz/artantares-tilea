@@ -23,7 +23,8 @@
     "./scripts/init.js",
     "./scripts/lores.js",
     "./scripts/city-traits.js",
-    "./scripts/subspecies.js"
+    "./scripts/subspecies.js",
+    "./scripts/careers.js"
   ],
   "packs": [
     {
