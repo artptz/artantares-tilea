@@ -1,0 +1,101 @@
+{
+  "name": "Cabriolet Driver",
+  "type": "career",
+  "_id": "zTRaEWLK2sAXM7GZ",
+  "img": "modules/wfrp4e-core/icons/careers/coachman-02.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Cabriolet Driver"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": false,
+      "fel": true
+    },
+    "status": {
+      "standing": 5,
+      "tier": "b"
+    },
+    "skills": [
+      "Athletics",
+      "Charm",
+      "Consume Alcohol",
+      "Endurance",
+      "Gossip",
+      "Haggle",
+      "Lore (Local)",
+      "Navigation",
+      "Perception",
+      "Stealth (Urban)",
+      "Animal Care",
+      "Charm Animal",
+      "Drive",
+      "Melee (Flail)",
+      "Lore (History)",
+      "Ride (Horse)"
+    ],
+    "talents": [
+      "Animal Affinity",
+      "Crack the Whip",
+      "Etiquette (Guilder)",
+      "Orientation"
+    ],
+    "trappings": [
+      "Cabriolet Cart",
+      "Draught Horse",
+      "Whip"
+    ],
+    "incomeSkill": [
+      12
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "L49gVEYDVASuUc3L",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645949100,
+    "modifiedTime": 1796645965144,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!zTRaEWLK2sAXM7GZ"
+}

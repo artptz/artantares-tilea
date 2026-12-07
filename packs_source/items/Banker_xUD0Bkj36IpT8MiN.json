@@ -1,0 +1,101 @@
+{
+  "name": "Banker",
+  "type": "career",
+  "_id": "xUD0Bkj36IpT8MiN",
+  "img": "modules/wfrp4e-core/icons/careers/advisor-02.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Banker"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": false,
+      "dex": true,
+      "int": true,
+      "wp": false,
+      "fel": true
+    },
+    "status": {
+      "standing": 1,
+      "tier": "g"
+    },
+    "skills": [
+      "Art (Writing)",
+      "Charm",
+      "Evaluate",
+      "Gamble",
+      "Gossip",
+      "Haggle",
+      "Language (Classical)",
+      "Lore (Local)",
+      "Perception",
+      "Sleight of Hand",
+      "Bribery",
+      "Cool",
+      "Intuition",
+      "Language (Any One)",
+      "Lore (Economy)",
+      "Lore (Law)"
+    ],
+    "talents": [
+      "Blather",
+      "Dealmaker",
+      "Etiquette (Guilder)",
+      "Supernumerate"
+    ],
+    "trappings": [
+      "Best Craftsmanship Clothing",
+      "Bodyguard",
+      "Bank Seals"
+    ],
+    "incomeSkill": [
+      14
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "WSdAf9o7GA6EmSV6",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645868346,
+    "modifiedTime": 1796645892683,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!xUD0Bkj36IpT8MiN"
+}

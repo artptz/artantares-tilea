@@ -1,0 +1,106 @@
+{
+  "name": "Shapeshifter Warlock",
+  "type": "career",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-04.png",
+  "system": {
+    "class": {
+      "value": "Peasants"
+    },
+    "careergroup": {
+      "value": "Shapeshifter"
+    },
+    "level": {
+      "value": 4
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": true,
+      "t": true,
+      "i": true,
+      "ag": true,
+      "dex": true,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 5,
+      "tier": "s"
+    },
+    "skills": [
+      "Channelling (Magick)",
+      "Endurance",
+      "Charm Animal",
+      "Language (Magick)",
+      "Lore (Magic)",
+      "Melee (Brawling)",
+      "Outdoor Survival",
+      "Perception",
+      "Athletics",
+      "Stealth (Rural)",
+      "Cool",
+      "Animal Care",
+      "Heal",
+      "Lore (Beasts)",
+      "Intuition",
+      "Trade (Herbalist)",
+      "Navigation",
+      "Research",
+      "Ride (Horse)",
+      "Track",
+      "Lore (Any One)",
+      "Leadership"
+    ],
+    "talents": [
+      "Frightening",
+      "Hardy",
+      "Resistant (Disease)",
+      "Sharp"
+    ],
+    "trappings": [
+      "Assortment of Animal Skulls",
+      "Ceremonial Cloak and Garland"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "gzgdeMPzWHO4PLRK",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646636379,
+    "modifiedTime": 1796646659520,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "aBTuPAICAAd83npe",
+  "sort": 400000,
+  "_key": "!items!aBTuPAICAAd83npe"
+}

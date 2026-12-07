@@ -1,0 +1,101 @@
+{
+  "name": "Cabriolet Proprietor",
+  "type": "career",
+  "_id": "sHWW4Tic70Orz3z0",
+  "img": "modules/wfrp4e-core/icons/careers/coachman-03.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Cabriolet Driver"
+    },
+    "level": {
+      "value": 3
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 1,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Charm",
+      "Consume Alcohol",
+      "Endurance",
+      "Gossip",
+      "Haggle",
+      "Lore (Local)",
+      "Navigation",
+      "Perception",
+      "Stealth (Urban)",
+      "Animal Care",
+      "Charm Animal",
+      "Drive",
+      "Melee (Flail)",
+      "Lore (History)",
+      "Ride (Horse)",
+      "Animal Training (Horse)",
+      "Bribery",
+      "Language (Any One)",
+      "Lore (Heraldry)"
+    ],
+    "talents": [
+      "Gregarious",
+      "Read/Write",
+      "Seasoned Traveller",
+      "Suave"
+    ],
+    "trappings": [],
+    "incomeSkill": [
+      12
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "L49gVEYDVASuUc3L",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645953033,
+    "modifiedTime": 1796646097464,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!sHWW4Tic70Orz3z0"
+}

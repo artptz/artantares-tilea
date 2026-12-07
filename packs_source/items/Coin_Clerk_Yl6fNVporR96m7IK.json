@@ -1,0 +1,93 @@
+{
+  "name": "Coin Clerk",
+  "type": "career",
+  "_id": "Yl6fNVporR96m7IK",
+  "img": "modules/wfrp4e-core/icons/careers/advisor-01.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Banker"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": false,
+      "dex": false,
+      "int": true,
+      "wp": false,
+      "fel": true
+    },
+    "status": {
+      "standing": 4,
+      "tier": "s"
+    },
+    "skills": [
+      "Art (Writing)",
+      "Charm",
+      "Evaluate",
+      "Gamble",
+      "Gossip",
+      "Haggle",
+      "Language (Classical)",
+      "Lore (Local)",
+      "Perception",
+      "Sleight of Hand"
+    ],
+    "talents": [
+      "Numismatic",
+      "Read/Write",
+      "Speedreader",
+      "Supportive"
+    ],
+    "trappings": [
+      "Writing Kit"
+    ],
+    "incomeSkill": [
+      2
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.yMN4eHgnbSwlnA2z]{Banker}</p><p></p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "WSdAf9o7GA6EmSV6",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645842281,
+    "modifiedTime": 1796646788385,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!Yl6fNVporR96m7IK"
+}

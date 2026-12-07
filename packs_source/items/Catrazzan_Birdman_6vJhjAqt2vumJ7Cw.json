@@ -1,0 +1,103 @@
+{
+  "name": "Catrazzan Birdman",
+  "type": "career",
+  "_id": "6vJhjAqt2vumJ7Cw",
+  "img": "modules/wfrp4e-core/icons/careers/engineer-02.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Catrazzan Birdman"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": true,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": true,
+      "fel": false
+    },
+    "status": {
+      "standing": 3,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Consume Alcohol",
+      "Dodge",
+      "Drive",
+      "Melee (Basic)",
+      "Navigation",
+      "Outdoor Survival",
+      "Perception",
+      "Ranged (Crossbow)",
+      "Trade (Carpenter)",
+      "Endurance",
+      "Lore (Science)",
+      "Language (Battle)",
+      "Ranged (Engineering)",
+      "Trade (Engineering)",
+      "Sail (Ornithopters)"
+    ],
+    "talents": [
+      "Etiquette (Soldiers)",
+      "Orientation",
+      "Read/Write",
+      "Sniper"
+    ],
+    "trappings": [
+      "Ornithopter",
+      "Handgun",
+      "Leather Jerkin",
+      "Trade Tools (Engineer)",
+      "Mask"
+    ],
+    "incomeSkill": [
+      15
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "2XLO6ZXnsyvJMN8l",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646136794,
+    "modifiedTime": 1796646177315,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!6vJhjAqt2vumJ7Cw"
+}

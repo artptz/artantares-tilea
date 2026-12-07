@@ -1,0 +1,95 @@
+{
+  "name": "Catrazzan Birdman Apprentice",
+  "type": "career",
+  "_id": "xM71yI967vpAQiql",
+  "img": "modules/wfrp4e-core/icons/careers/engineer-01.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Catrazzan Birdman"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": true,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": false,
+      "fel": false
+    },
+    "status": {
+      "standing": 1,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Consume Alcohol",
+      "Dodge",
+      "Drive",
+      "Melee (Basic)",
+      "Navigation",
+      "Outdoor Survival",
+      "Perception",
+      "Ranged (Crossbow)",
+      "Trade (Carpenter)"
+    ],
+    "talents": [
+      "Accurate Shot",
+      "Gunner",
+      "Rapid Reload",
+      "Tinker"
+    ],
+    "trappings": [
+      "Crossbow",
+      "Hand Weapon",
+      "Trade Tools (Carpenter)"
+    ],
+    "incomeSkill": [
+      8
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.NDffsKTWNuK53RRn]{Catrazzan Birdman}</p><p></p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "2XLO6ZXnsyvJMN8l",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646139740,
+    "modifiedTime": 1796646816796,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!items!xM71yI967vpAQiql"
+}

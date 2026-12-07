@@ -1,0 +1,105 @@
+{
+  "name": "Catrazzan Birdman Captain",
+  "type": "career",
+  "_id": "Mf85NW6pKrEybkdd",
+  "img": "modules/wfrp4e-core/icons/careers/engineer-04.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Catrazzan Birdman"
+    },
+    "level": {
+      "value": 4
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": true,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 1,
+      "tier": "g"
+    },
+    "skills": [
+      "Athletics",
+      "Consume Alcohol",
+      "Dodge",
+      "Drive",
+      "Melee (Basic)",
+      "Navigation",
+      "Outdoor Survival",
+      "Perception",
+      "Ranged (Crossbow)",
+      "Trade (Carpenter)",
+      "Endurance",
+      "Lore (Science)",
+      "Language (Battle)",
+      "Ranged (Engineering)",
+      "Trade (Engineering)",
+      "Sail (Ornithopters)",
+      "Intuition",
+      "Lore (Artillery)",
+      "Leadership",
+      "Ride (Horse)",
+      "Charm",
+      "Lore (Warfare)"
+    ],
+    "talents": [
+      "Inspiring",
+      "Stout-hearted",
+      "Unshakeable",
+      "War Leader"
+    ],
+    "trappings": [
+      "Batallions of Catrazzan Birdmen"
+    ],
+    "incomeSkill": [
+      15
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "2XLO6ZXnsyvJMN8l",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646142138,
+    "modifiedTime": 1796646188650,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!Mf85NW6pKrEybkdd"
+}

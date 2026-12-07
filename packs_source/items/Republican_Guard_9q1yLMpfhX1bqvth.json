@@ -1,0 +1,102 @@
+{
+  "name": "Republican Guard",
+  "type": "career",
+  "_id": "9q1yLMpfhX1bqvth",
+  "img": "modules/wfrp4e-core/icons/careers/knight-02.png",
+  "system": {
+    "class": {
+      "value": "Warriors"
+    },
+    "careergroup": {
+      "value": "Republican Guard"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": true,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": false,
+      "fel": false
+    },
+    "status": {
+      "standing": 2,
+      "tier": "s"
+    },
+    "skills": [
+      "Consume Alcohol",
+      "Endurance",
+      "Entertain (Storytelling)",
+      "Gamble",
+      "Gossip",
+      "Intuition",
+      "Melee (Basic)",
+      "Perception",
+      "Cool",
+      "Lore (Local)",
+      "Athletics",
+      "Lore (Law)",
+      "Dodge",
+      "Intimidate",
+      "Melee (Polearm)",
+      "Ranged (Bow)"
+    ],
+    "talents": [
+      "Disarm",
+      "Reversal",
+      "Shieldsman",
+      "Strike Mighty Blow"
+    ],
+    "trappings": [
+      "Bow with 10 Arrows",
+      "Sleeved Mail Shirt",
+      "Shield",
+      "Spear"
+    ],
+    "incomeSkill": [
+      7
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "byYrA9EGKkj5umb1",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646550731,
+    "modifiedTime": 1796646570153,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!9q1yLMpfhX1bqvth"
+}

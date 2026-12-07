@@ -1,0 +1,104 @@
+{
+  "name": "Master Mindbender",
+  "type": "career",
+  "_id": "MvMAvys9IhMIgNqX",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-03.png",
+  "system": {
+    "class": {
+      "value": "Peasants"
+    },
+    "careergroup": {
+      "value": "Mindbender"
+    },
+    "level": {
+      "value": 3
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": true,
+      "t": true,
+      "i": true,
+      "ag": true,
+      "dex": true,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 2,
+      "tier": "s"
+    },
+    "skills": [
+      "Channelling (Magick)",
+      "Cool",
+      "Charm",
+      "Language (Magick)",
+      "Lore (Magic)",
+      "Melee (Polearm)",
+      "Dodge",
+      "Perception",
+      "Intuition",
+      "Trade (Charms)",
+      "Augury",
+      "Bribery",
+      "Gossip",
+      "Lore (Any One)",
+      "Intimidate",
+      "Lore (Spirits)",
+      "Language (Any One)",
+      "Research",
+      "Ride (Horse)",
+      "Lore (Politics)"
+    ],
+    "talents": [
+      "Instinctive Diction",
+      "Cat-tongued",
+      "Magical Sense",
+      "Strong-minded"
+    ],
+    "trappings": [
+      "Isolated Hut",
+      "Apprentice"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "YV1aFx6N1NjKsN1J",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646354764,
+    "modifiedTime": 1796646384090,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!MvMAvys9IhMIgNqX"
+}

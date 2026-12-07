@@ -1,0 +1,94 @@
+{
+  "name": "Cabriolet Runner",
+  "type": "career",
+  "_id": "VV9cCkTiPcEdiEju",
+  "img": "modules/wfrp4e-core/icons/careers/coachman-01.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Cabriolet Driver"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": false,
+      "fel": true
+    },
+    "status": {
+      "standing": 3,
+      "tier": "b"
+    },
+    "skills": [
+      "Athletics",
+      "Charm",
+      "Consume Alcohol",
+      "Endurance",
+      "Gossip",
+      "Haggle",
+      "Lore (Local)",
+      "Navigation",
+      "Perception",
+      "Stealth (Urban)"
+    ],
+    "talents": [
+      "Fleet Footed",
+      "Sprinter",
+      "Sturdy",
+      "Tenacious"
+    ],
+    "trappings": [
+      "Hand-held Cart",
+      "Shoes"
+    ],
+    "incomeSkill": [
+      0
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.ODuc2t27Pe7Q4uSo]{Cabriolet Driver}</p><p></p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "L49gVEYDVASuUc3L",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645943253,
+    "modifiedTime": 1796646804758,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!VV9cCkTiPcEdiEju"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Initiate of the Raven",
+  "type": "career",
+  "_id": "u2DMz1B0DyUHBi6Z",
+  "img": "modules/wfrp4e-core/icons/careers/priest-01.png",
+  "system": {
+    "class": {
+      "value": "Academics"
+    },
+    "careergroup": {
+      "value": "Priest of Morr"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": false,
+      "t": true,
+      "i": false,
+      "ag": true,
+      "dex": false,
+      "int": false,
+      "wp": true,
+      "fel": false
+    },
+    "status": {
+      "standing": 2,
+      "tier": "b"
+    },
+    "skills": [
+      "Athletics",
+      "Cool",
+      "Endurance",
+      "Intuition",
+      "Lore (Theology)",
+      "Perception",
+      "Pray",
+      "Research",
+      "Lore (Undead)",
+      "Stealth (Underground)"
+    ],
+    "talents": [
+      "Bless (Morr)",
+      "Holy Visions",
+      "Read/Write",
+      "Coolheaded"
+    ],
+    "trappings": [
+      "Religious Symbol",
+      "Robes",
+      "Spade"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.P5FTMGio80qzBJj2]{Priest of Morr}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "Iiv249nchipquqiV",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646492546,
+    "modifiedTime": 1796646874991,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": -100000,
+  "_key": "!items!u2DMz1B0DyUHBi6Z"
+}

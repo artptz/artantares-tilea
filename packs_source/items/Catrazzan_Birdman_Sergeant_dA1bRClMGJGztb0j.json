@@ -1,0 +1,104 @@
+{
+  "name": "Catrazzan Birdman Sergeant",
+  "type": "career",
+  "_id": "dA1bRClMGJGztb0j",
+  "img": "modules/wfrp4e-core/icons/careers/engineer-03.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Catrazzan Birdman"
+    },
+    "level": {
+      "value": 3
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": true,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": true,
+      "fel": false
+    },
+    "status": {
+      "standing": 5,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Consume Alcohol",
+      "Dodge",
+      "Drive",
+      "Melee (Basic)",
+      "Navigation",
+      "Outdoor Survival",
+      "Perception",
+      "Ranged (Crossbow)",
+      "Trade (Carpenter)",
+      "Endurance",
+      "Lore (Science)",
+      "Language (Battle)",
+      "Ranged (Engineering)",
+      "Trade (Engineering)",
+      "Sail (Ornithopters)",
+      "Intuition",
+      "Lore (Artillery)",
+      "Leadership",
+      "Ride (Horse)"
+    ],
+    "talents": [
+      "Acute Sense (Sight)",
+      "Maverick",
+      "Sharpshooter",
+      "Short Fuse"
+    ],
+    "trappings": [
+      "Uniform",
+      "Telescope"
+    ],
+    "incomeSkill": [
+      15
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "2XLO6ZXnsyvJMN8l",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646143784,
+    "modifiedTime": 1796646183167,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!dA1bRClMGJGztb0j"
+}

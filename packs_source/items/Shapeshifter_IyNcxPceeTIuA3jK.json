@@ -1,0 +1,101 @@
+{
+  "name": "Shapeshifter",
+  "type": "career",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-02.png",
+  "system": {
+    "class": {
+      "value": "Peasants"
+    },
+    "careergroup": {
+      "value": "Shapeshifter"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": false,
+      "t": true,
+      "i": true,
+      "ag": false,
+      "dex": true,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 4,
+      "tier": "b"
+    },
+    "skills": [
+      "Channelling (Magick)",
+      "Endurance",
+      "Charm Animal",
+      "Language (Magick)",
+      "Lore (Magic)",
+      "Melee (Brawling)",
+      "Outdoor Survival",
+      "Perception",
+      "Athletics",
+      "Stealth (Rural)",
+      "Cool",
+      "Animal Care",
+      "Heal",
+      "Lore (Beasts)",
+      "Intuition",
+      "Trade (Herbalist)"
+    ],
+    "talents": [
+      "Aethyric Attunement",
+      "Acute Sense (Any One)",
+      "Arcane Magic (Way of the Body)",
+      "Sixth Sense"
+    ],
+    "trappings": [
+      "Antitoxin Kit",
+      "Healing Poultice",
+      "Trade Tools (Herbalist)"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "gzgdeMPzWHO4PLRK",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646627039,
+    "modifiedTime": 1796646647232,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "IyNcxPceeTIuA3jK",
+  "sort": 100000,
+  "_key": "!items!IyNcxPceeTIuA3jK"
+}

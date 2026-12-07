@@ -1,0 +1,106 @@
+{
+  "name": "Lector of the Shroud",
+  "type": "career",
+  "_id": "UptqmlN6znCIOxNW",
+  "img": "modules/wfrp4e-core/icons/careers/priest-04.png",
+  "system": {
+    "class": {
+      "value": "Academics"
+    },
+    "careergroup": {
+      "value": "Priest of Morr"
+    },
+    "level": {
+      "value": 4
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": false,
+      "t": true,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 4,
+      "tier": "g"
+    },
+    "skills": [
+      "Athletics",
+      "Cool",
+      "Endurance",
+      "Intuition",
+      "Lore (Theology)",
+      "Perception",
+      "Pray",
+      "Research",
+      "Lore (Undead)",
+      "Stealth (Underground)",
+      "Art (Engraving)",
+      "Augury",
+      "Heal",
+      "Intimidate",
+      "Melee (Polearm)",
+      "Trade (Embalmer or Stonemason)",
+      "Entertain (Speeches)",
+      "Leadership",
+      "Lore (Dreams)",
+      "Ride (Horse)",
+      "Language (Any One)",
+      "Lore (Politics)"
+    ],
+    "talents": [
+      "Master Orator",
+      "Pure Soul",
+      "Resistant (Disease)",
+      "Savant (Undead)"
+    ],
+    "trappings": [
+      "Library (Theology)",
+      "Subordinate High Priests"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "Iiv249nchipquqiV",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646494835,
+    "modifiedTime": 1796646512176,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!UptqmlN6znCIOxNW"
+}

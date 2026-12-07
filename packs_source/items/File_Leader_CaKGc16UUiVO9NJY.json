@@ -1,0 +1,104 @@
+{
+  "name": "File Leader",
+  "type": "career",
+  "_id": "CaKGc16UUiVO9NJY",
+  "img": "modules/wfrp4e-core/icons/careers/soldier-03.png",
+  "system": {
+    "class": {
+      "value": "Warriors"
+    },
+    "careergroup": {
+      "value": "Pikeman"
+    },
+    "level": {
+      "value": 3
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": true,
+      "t": true,
+      "i": true,
+      "ag": false,
+      "dex": false,
+      "int": false,
+      "wp": true,
+      "fel": false
+    },
+    "status": {
+      "standing": 4,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Climb",
+      "Consume Alcohol",
+      "Dodge",
+      "Endurance",
+      "Gamble",
+      "Language (Battle)",
+      "Language (Tilean)",
+      "Melee (Basic)",
+      "Melee (Polearm)",
+      "Cool",
+      "Gossip",
+      "Heal",
+      "Intimidate",
+      "Lore (Warfare)",
+      "Outdoor Survival",
+      "Haggle",
+      "Intuition",
+      "Leadership",
+      "Perception"
+    ],
+    "talents": [
+      "Combat Aware",
+      "Combat Reflexes",
+      "Field Dressing",
+      "Robust"
+    ],
+    "trappings": [
+      "Plate Breastplate",
+      "Sash of Rank"
+    ],
+    "incomeSkill": [
+      9
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "EKWErdoBsqUZlePK",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646420144,
+    "modifiedTime": 1796646447528,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!CaKGc16UUiVO9NJY"
+}

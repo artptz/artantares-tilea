@@ -1,0 +1,96 @@
+{
+  "name": "Recruit",
+  "type": "career",
+  "_id": "EhIolRLkPSsRoRLl",
+  "img": "modules/wfrp4e-core/icons/careers/soldier-01.png",
+  "system": {
+    "class": {
+      "value": "Warriors"
+    },
+    "careergroup": {
+      "value": "Pikeman"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": true,
+      "t": true,
+      "i": false,
+      "ag": false,
+      "dex": false,
+      "int": false,
+      "wp": false,
+      "fel": false
+    },
+    "status": {
+      "standing": 5,
+      "tier": "b"
+    },
+    "skills": [
+      "Athletics",
+      "Climb",
+      "Consume Alcohol",
+      "Dodge",
+      "Endurance",
+      "Gamble",
+      "Language (Battle)",
+      "Language (Tilean)",
+      "Melee (Basic)",
+      "Melee (Polearm)"
+    ],
+    "talents": [
+      "Drilled",
+      "Reaction Strike",
+      "Very Strong",
+      "Warrior Born"
+    ],
+    "trappings": [
+      "Leather Breastplate",
+      "Leather Skullcap",
+      "Pike",
+      "Uniform in Unit Colours"
+    ],
+    "incomeSkill": [
+      9
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.mGMZSWoJnbnRze1h]{Pikeman}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "EKWErdoBsqUZlePK",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646421919,
+    "modifiedTime": 1796646863166,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!EhIolRLkPSsRoRLl"
+}

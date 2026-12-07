@@ -1,0 +1,103 @@
+{
+  "name": "Guildmaster",
+  "type": "career",
+  "_id": "SF9Idir5fsWJiHKU",
+  "img": "modules/wfrp4e-core/icons/careers/coachman-04.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Cabriolet Driver"
+    },
+    "level": {
+      "value": 4
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": false,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 4,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Charm",
+      "Consume Alcohol",
+      "Endurance",
+      "Gossip",
+      "Haggle",
+      "Lore (Local)",
+      "Navigation",
+      "Perception",
+      "Stealth (Urban)",
+      "Animal Care",
+      "Charm Animal",
+      "Drive",
+      "Melee (Flail)",
+      "Lore (History)",
+      "Ride (Horse)",
+      "Animal Training (Horse)",
+      "Bribery",
+      "Language (Any One)",
+      "Lore (Heraldry)",
+      "Intuition",
+      "Leadership"
+    ],
+    "talents": [
+      "Briber",
+      "Dealmaker",
+      "Iron Will",
+      "Schemer"
+    ],
+    "trappings": [],
+    "incomeSkill": [
+      20
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "L49gVEYDVASuUc3L",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796645955598,
+    "modifiedTime": 1796645978951,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 500000,
+  "_key": "!items!SF9Idir5fsWJiHKU"
+}

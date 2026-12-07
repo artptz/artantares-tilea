@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "KA1pUBqEE3HCUMpL",
+  "name": "Pikeman",
+  "color": null,
+  "sorting": "m",
+  "_id": "EKWErdoBsqUZlePK",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646412184,
+    "modifiedTime": 1796646412184,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!EKWErdoBsqUZlePK"
+}

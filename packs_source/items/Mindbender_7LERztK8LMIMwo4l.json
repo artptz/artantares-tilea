@@ -1,0 +1,101 @@
+{
+  "name": "Mindbender",
+  "type": "career",
+  "_id": "7LERztK8LMIMwo4l",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-02.png",
+  "system": {
+    "class": {
+      "value": "Peasants"
+    },
+    "careergroup": {
+      "value": "Mindbender"
+    },
+    "level": {
+      "value": 2
+    },
+    "characteristics": {
+      "ws": false,
+      "bs": false,
+      "s": true,
+      "t": true,
+      "i": true,
+      "ag": false,
+      "dex": true,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 4,
+      "tier": "b"
+    },
+    "skills": [
+      "Channelling (Magick)",
+      "Cool",
+      "Charm",
+      "Language (Magick)",
+      "Lore (Magic)",
+      "Melee (Polearm)",
+      "Dodge",
+      "Perception",
+      "Intuition",
+      "Trade (Charms)",
+      "Augury",
+      "Bribery",
+      "Gossip",
+      "Lore (Any One)",
+      "Intimidate",
+      "Lore (Spirits)"
+    ],
+    "talents": [
+      "Aethyric Attunement",
+      "Argumentative",
+      "Arcane Magic (Way of the Mind)",
+      "Bookish"
+    ],
+    "trappings": [
+      "Antitoxin Kit",
+      "Healing Poultice",
+      "Trade Tools (Herbalist)"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "YV1aFx6N1NjKsN1J",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646352591,
+    "modifiedTime": 1796646379043,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 150000,
+  "_key": "!items!7LERztK8LMIMwo4l"
+}

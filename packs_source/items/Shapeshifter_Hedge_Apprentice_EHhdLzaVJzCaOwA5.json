@@ -1,0 +1,95 @@
+{
+  "name": "Shapeshifter Hedge Apprentice",
+  "type": "career",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-01.png",
+  "system": {
+    "class": {
+      "value": "Peasants"
+    },
+    "careergroup": {
+      "value": "Shapeshifter"
+    },
+    "level": {
+      "value": 1
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": false,
+      "t": true,
+      "i": false,
+      "ag": false,
+      "dex": true,
+      "int": true,
+      "wp": true,
+      "fel": true
+    },
+    "status": {
+      "standing": 2,
+      "tier": "b"
+    },
+    "skills": [
+      "Channelling (Magick)",
+      "Endurance",
+      "Charm Animal",
+      "Language (Magick)",
+      "Lore (Magic)",
+      "Melee (Brawling)",
+      "Outdoor Survival",
+      "Perception",
+      "Athletics",
+      "Stealth (Rural)"
+    ],
+    "talents": [
+      "Second Sight",
+      "Petty Magic",
+      "Rover",
+      "Read/Write"
+    ],
+    "trappings": [
+      "1d10 Lucky Charms",
+      "Quarterstaff",
+      "Backpack"
+    ],
+    "incomeSkill": [
+      6
+    ],
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.EG4K2N7DeHuObYwW]{Shapeshifter}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "gzgdeMPzWHO4PLRK",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646633542,
+    "modifiedTime": 1796646898242,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "EHhdLzaVJzCaOwA5",
+  "sort": 0,
+  "_key": "!items!EHhdLzaVJzCaOwA5"
+}

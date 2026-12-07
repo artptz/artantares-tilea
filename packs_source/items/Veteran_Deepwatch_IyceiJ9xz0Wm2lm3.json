@@ -1,0 +1,105 @@
+{
+  "name": "Veteran Deepwatch",
+  "type": "career",
+  "_id": "IyceiJ9xz0Wm2lm3",
+  "img": "modules/wfrp4e-core/icons/careers/miner-04.png",
+  "system": {
+    "class": {
+      "value": ""
+    },
+    "careergroup": {
+      "value": "Deepwatch"
+    },
+    "level": {
+      "value": 4
+    },
+    "characteristics": {
+      "ws": true,
+      "bs": false,
+      "s": true,
+      "t": false,
+      "i": true,
+      "ag": true,
+      "dex": false,
+      "int": true,
+      "wp": true,
+      "fel": false
+    },
+    "status": {
+      "standing": 5,
+      "tier": "s"
+    },
+    "skills": [
+      "Athletics",
+      "Climb",
+      "Dodge",
+      "Endurance",
+      "Evaluate",
+      "Melee (Any)",
+      "Navigation",
+      "Perception",
+      "Stealth (Underground)",
+      "Swim",
+      "Charm",
+      "Cool",
+      "Gossip",
+      "Outdoor Survival",
+      "Track",
+      "Secret Signs (Deepwatch)",
+      "Entertain (Storytelling)",
+      "Haggle",
+      "Lore (Geology)",
+      "Set Trap",
+      "Intuition",
+      "Leadership"
+    ],
+    "talents": [
+      "Combat Aware",
+      "Relentless",
+      "Robust",
+      "Strike Mighty Blow"
+    ],
+    "trappings": [
+      "Subordinate Deepwatch"
+    ],
+    "incomeSkill": [
+      8
+    ],
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "current": {
+      "value": false
+    },
+    "complete": {
+      "value": false
+    },
+    "addedSkills": [],
+    "requiredTrappings": [],
+    "trappingsOwned": [],
+    "previousCareer": {}
+  },
+  "effects": [],
+  "folder": "G50TzEwfK88vsg2j",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796646233169,
+    "modifiedTime": 1796646270703,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!IyceiJ9xz0Wm2lm3"
+}
