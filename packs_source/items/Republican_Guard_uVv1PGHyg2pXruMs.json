@@ -1,0 +1,313 @@
+{
+  "name": "Republican Guard",
+  "type": "careerPath",
+  "_id": "uVv1PGHyg2pXruMs",
+  "img": "modules/wfrp4e-core/icons/careers/knight-01.png",
+  "system": {
+    "class": "Warriors",
+    "characteristics": {
+      "ws": 1,
+      "t": 3,
+      "ag": 2,
+      "i": 1,
+      "s": 1,
+      "int": null,
+      "wp": 4
+    },
+    "tiers": {
+      "gTxHixydLdCoWRmj": {
+        "name": "Republican Guard Sentry",
+        "level": 1,
+        "status": {
+          "standing": 1,
+          "tier": "s"
+        },
+        "skills": [
+          "Consume Alcohol",
+          "Endurance",
+          "Entertain (Storytelling)",
+          "Gamble",
+          "Gossip",
+          "Intuition",
+          "Melee (Basic)",
+          "Perception",
+          "Cool",
+          "Lore (Local)"
+        ],
+        "talents": [
+          "Beat Blade",
+          "Relentless",
+          "Strike to Injure",
+          "Tenacious"
+        ],
+        "incomeSkill": [
+          7
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "rrDdrgArul8sS8mN",
+                "type": "option"
+              },
+              {
+                "id": "1aw1AEORsDO2eGK2",
+                "type": "option"
+              },
+              {
+                "id": "rwm30ucvniJ1jtJm",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Buckler",
+              "id": "rrDdrgArul8sS8mN",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "1aw1AEORsDO2eGK2",
+              "name": "Leather Jerkin",
+              "documentId": "Compendium.wfrp4e-archives3.items.Item.EJjN7oviLZDzrbnQ",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Storm Lantern with Oil",
+              "id": "rwm30ucvniJ1jtJm",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "9q1yLMpfhX1bqvth": {
+        "name": "Republican Guard",
+        "level": 2,
+        "status": {
+          "standing": 2,
+          "tier": "s"
+        },
+        "skills": [
+          "Athletics",
+          "Lore (Law)",
+          "Dodge",
+          "Intimidate",
+          "Melee (Polearm)",
+          "Ranged (Bow)"
+        ],
+        "talents": [
+          "Disarm",
+          "Reversal",
+          "Shieldsman",
+          "Strike Mighty Blow"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "LLNY5fhWziVyy87g",
+                "type": "option"
+              },
+              {
+                "id": "OEYxrxu6rGOaDJfG",
+                "type": "option"
+              },
+              {
+                "id": "ObdDeCr4znTy9r03",
+                "type": "option"
+              },
+              {
+                "id": "NX3849jkiIjWswbm",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Bow with 10 Arrows",
+              "id": "LLNY5fhWziVyy87g",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Sleeved Mail Shirt",
+              "id": "OEYxrxu6rGOaDJfG",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "ObdDeCr4znTy9r03",
+              "name": "Shield",
+              "documentId": "Compendium.wfrp4e-core.items.Item.8nJ9R8tbhW42VGhr",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "NX3849jkiIjWswbm",
+              "name": "Spear",
+              "documentId": "Compendium.wfrp4e-core.items.Item.zIuarD5mB0EF0ji0",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "pUf4a817P7iydsbN": {
+        "name": "Scarlet Guard",
+        "level": 3,
+        "status": {
+          "standing": 3,
+          "tier": "s"
+        },
+        "skills": [
+          "Heal",
+          "Language (Battle)",
+          "Ride (Horse)",
+          "Melee (Parry)"
+        ],
+        "talents": [
+          "Fearless (Criminals)",
+          "Combat Reflexes",
+          "Stout-hearted",
+          "Hardy"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "m2ee7RBoj5RXLLaW",
+                "type": "option"
+              },
+              {
+                "id": "nVkN8JtEhIIapksu",
+                "type": "option"
+              },
+              {
+                "id": "4U7gzZ3ow5OZGALa",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Great Weapon or Halberd",
+              "id": "m2ee7RBoj5RXLLaW",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Helmet",
+              "id": "nVkN8JtEhIIapksu",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "4U7gzZ3ow5OZGALa",
+              "name": "Uniform",
+              "documentId": "Compendium.wfrp4e-core.items.Item.CB6cxxqy5vXcV6gf",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "rAfHb0jmWhNfXaBl": {
+        "name": "Crimson Guard",
+        "level": 4,
+        "status": {
+          "standing": 5,
+          "tier": "s"
+        },
+        "skills": [
+          "Leadership",
+          "Lore (Warfare)"
+        ],
+        "talents": [
+          "Combat Master",
+          "Furious Assault",
+          "Iron Will",
+          "Reaction Strike"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "rkgko4fEgi7LQnWx",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "rkgko4fEgi7LQnWx",
+              "name": "Breastplate",
+              "documentId": "Compendium.wfrp4e-archives3.items.Item.PG3ECMNwspsz1NmY",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      }
+    },
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.HndWncfaHb0nzNUq]{Republican Guard}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    }
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796599699306,
+    "modifiedTime": 1796601397484,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!uVv1PGHyg2pXruMs"
+}

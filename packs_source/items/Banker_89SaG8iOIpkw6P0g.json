@@ -1,0 +1,251 @@
+{
+  "name": "Banker",
+  "type": "careerPath",
+  "_id": "89SaG8iOIpkw6P0g",
+  "img": "modules/wfrp4e-core/icons/careers/advisor-01.png",
+  "system": {
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.yMN4eHgnbSwlnA2z]{Banker}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "tiers": {
+      "Yl6fNVporR96m7IK": {
+        "level": 1,
+        "status": {
+          "standing": 4,
+          "tier": "s"
+        },
+        "skills": [
+          "Art (Writing)",
+          "Charm",
+          "Evaluate",
+          "Gamble",
+          "Gossip",
+          "Haggle",
+          "Language (Classical)",
+          "Lore (Local)",
+          "Perception",
+          "Sleight of Hand"
+        ],
+        "talents": [
+          "Numismatic",
+          "Read/Write",
+          "Speedreader",
+          "Supportive"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": [
+              {
+                "id": "jGEZIOAlyhKItM9D",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "jGEZIOAlyhKItM9D",
+              "name": "Writing Kit",
+              "documentId": "6OmsMPtz0NzCwvzL",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [
+          2
+        ],
+        "name": "Coin Clerk"
+      },
+      "xUD0Bkj36IpT8MiN": {
+        "level": 2,
+        "status": {
+          "standing": 1,
+          "tier": "g"
+        },
+        "skills": [
+          "Bribery",
+          "Cool",
+          "Intuition",
+          "Language (Any One)",
+          "Lore (Economy)",
+          "Lore (Law)"
+        ],
+        "talents": [
+          "Blather",
+          "Dealmaker",
+          "Etiquette (Guilder)",
+          "Supernumerate"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "Fra8h2gTZISwEYE3",
+                "type": "option"
+              },
+              {
+                "id": "tXSdEiMKdnsXWdJw",
+                "type": "option"
+              },
+              {
+                "id": "xhJTadKs16elSinV",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "Fra8h2gTZISwEYE3",
+              "name": "Best Craftsmanship Clothing",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "tXSdEiMKdnsXWdJw",
+              "name": "Bodyguard",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "xhJTadKs16elSinV",
+              "name": "Bank Seals",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [
+          4
+        ],
+        "name": "Banker"
+      },
+      "iDxU4HgAUvh45Vmn": {
+        "level": 3,
+        "status": {
+          "standing": 3,
+          "tier": "g"
+        },
+        "skills": [
+          "Intimidate",
+          "Leadership",
+          "Ride (Horse)",
+          "Secret Signs (Guilder)"
+        ],
+        "talents": [
+          "Cat-tongued",
+          "Etiquette (Nobles)",
+          "Embezzle",
+          "Iron WIll"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": [
+              {
+                "id": "rhAdZtGvXdd7MEtY",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "rhAdZtGvXdd7MEtY",
+              "name": "5,000 GC",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Investor"
+      },
+      "yL6X6FpihOdLtk9y": {
+        "level": 4,
+        "status": {
+          "standing": 5,
+          "tier": "g"
+        },
+        "skills": [
+          "Language (Any One)",
+          "Lore (Politics)"
+        ],
+        "talents": [
+          "Commanding Presence",
+          "Noble Blood",
+          "Schemer",
+          "Wealthy"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": [
+              {
+                "id": "X8BpjJ8jEEY5N2kE",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "X8BpjJ8jEEY5N2kE",
+              "name": "Bank",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Oligarch"
+      }
+    },
+    "characteristics": {
+      "ws": 3,
+      "i": 1,
+      "dex": 2,
+      "int": 1,
+      "wp": 4,
+      "fel": 1
+    },
+    "class": ""
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796485184824,
+    "modifiedTime": 1796601397486,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 600000,
+  "_key": "!items!89SaG8iOIpkw6P0g"
+}

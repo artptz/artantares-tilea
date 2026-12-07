@@ -1,0 +1,125 @@
+{
+  "folder": "QciA8aA3CROrICS3",
+  "name": "Scythe",
+  "type": "weapon",
+  "img": "modules/wfrp4e-core/icons/equipment/weapons/hand-weapon.png",
+  "system": {
+    "description": {
+      "value": ""
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "quantity": {
+      "value": 1
+    },
+    "encumbrance": {
+      "value": 3
+    },
+    "price": {
+      "gc": 0,
+      "ss": 16,
+      "bp": 0
+    },
+    "availability": {
+      "value": "common"
+    },
+    "location": {
+      "value": ""
+    },
+    "damageToItem": {
+      "value": null,
+      "shield": null
+    },
+    "damage": {
+      "dice": "",
+      "value": "SB+5"
+    },
+    "reach": {
+      "value": "long"
+    },
+    "range": {
+      "value": ""
+    },
+    "skill": {
+      "value": ""
+    },
+    "modeOverride": {
+      "value": "melee"
+    },
+    "twohanded": {
+      "value": true
+    },
+    "ammunitionGroup": {
+      "value": ""
+    },
+    "currentAmmo": {
+      "value": ""
+    },
+    "consumesAmmo": {
+      "value": false
+    },
+    "weaponGroup": {
+      "value": "polearm"
+    },
+    "qualities": {
+      "value": [
+        {
+          "name": "impale",
+          "value": null
+        },
+        {
+          "name": "penetrating",
+          "value": null
+        }
+      ]
+    },
+    "flaws": {
+      "value": [
+        {
+          "name": "slow",
+          "value": null
+        },
+        {
+          "name": "unbalanced",
+          "value": null
+        }
+      ]
+    },
+    "special": {
+      "value": ""
+    },
+    "equipped": {
+      "value": false
+    },
+    "loaded": {
+      "value": false,
+      "repeater": false,
+      "amt": 0
+    },
+    "offhand": {
+      "value": false
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yzxZ3lwv1c6jvj70": 3,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.1.2",
+    "createdTime": 1795432257384,
+    "modifiedTime": 1795432500100,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "bZnb5DqMteotvGU6",
+  "sort": 0,
+  "_key": "!items!bZnb5DqMteotvGU6"
+}

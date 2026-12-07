@@ -1,0 +1,303 @@
+{
+  "name": "Mindbender",
+  "type": "careerPath",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-01.png",
+  "system": {
+    "class": "Peasants",
+    "characteristics": {
+      "t": null,
+      "i": 2,
+      "dex": null,
+      "int": 1,
+      "fel": 1,
+      "wp": 1,
+      "ws": 4,
+      "s": null,
+      "ag": 3
+    },
+    "tiers": {
+      "QreTSlhgK9IfwTJa": {
+        "name": "Mindbender Hedge Apprentice",
+        "level": 1,
+        "status": {
+          "standing": 2,
+          "tier": "b"
+        },
+        "skills": [
+          "Channelling (Magick)",
+          "Cool",
+          "Charm",
+          "Language (Magick)",
+          "Lore (Magic)",
+          "Melee (Polearm)",
+          "Dodge",
+          "Perception",
+          "Intuition",
+          "Trade (Charms)"
+        ],
+        "talents": [
+          "Second Sight",
+          "Petty Magic",
+          "Sixth Sense",
+          "Read/Write"
+        ],
+        "incomeSkill": [
+          6
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "Fw7CzKzmunVC9b2k",
+                "type": "option"
+              },
+              {
+                "id": "Px8QuWHQhwBFs3aR",
+                "type": "option"
+              },
+              {
+                "id": "VX5a7UBIEQvOhFbq",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "1d10 Lucky Charms",
+              "id": "Fw7CzKzmunVC9b2k",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Px8QuWHQhwBFs3aR",
+              "name": "Quarterstaff",
+              "documentId": "Compendium.wfrp4e-core.items.Item.GkeMJrsqxQIek1xK",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "VX5a7UBIEQvOhFbq",
+              "name": "Backpack",
+              "documentId": "Compendium.wfrp4e-core.items.Item.kJziKlct30lfAiYA",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "7LERztK8LMIMwo4l": {
+        "name": "Mindbender",
+        "level": 2,
+        "status": {
+          "standing": 4,
+          "tier": "b"
+        },
+        "skills": [
+          "Augury",
+          "Bribery",
+          "Gossip",
+          "Lore (Any One)",
+          "Intimidate",
+          "Lore (Spirits)"
+        ],
+        "talents": [
+          "Aethyric Attunement",
+          "Argumentative",
+          "Arcane Magic (Way of the Mind)",
+          "Bookish"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "qYoeIyHv5UjIMpdq",
+                "type": "option"
+              },
+              {
+                "id": "EgaXg1PaH99r1Fn1",
+                "type": "option"
+              },
+              {
+                "id": "Yv4iZFCtaThIu7Bd",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "qYoeIyHv5UjIMpdq",
+              "name": "Antitoxin Kit",
+              "documentId": "Compendium.wfrp4e-core.items.Item.hhImniNwHKmcC6FK",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "EgaXg1PaH99r1Fn1",
+              "name": "Healing Poultice",
+              "documentId": "Compendium.wfrp4e-core.items.Item.s2lBWQFQt6M5Pngb",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Yv4iZFCtaThIu7Bd",
+              "name": "Trade Tools (Herbalist)",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "MvMAvys9IhMIgNqX": {
+        "name": "Master Mindbender",
+        "level": 3,
+        "status": {
+          "standing": 2,
+          "tier": "s"
+        },
+        "skills": [
+          "Language (Any One)",
+          "Research",
+          "Ride (Horse)",
+          "Lore (Politics)"
+        ],
+        "talents": [
+          "Instinctive Diction",
+          "Cat-tongued",
+          "Magical Sense",
+          "Strong-minded"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "QB9s5T1nI2O9aO1y",
+                "type": "option"
+              },
+              {
+                "id": "GSgPThMGW6Ir6UQL",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Isolated Hut",
+              "id": "QB9s5T1nI2O9aO1y",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Apprentice",
+              "id": "GSgPThMGW6Ir6UQL",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "fa7YavtVsSc8QI7Q": {
+        "name": "Mindbender Warlock",
+        "level": 4,
+        "status": {
+          "standing": 5,
+          "tier": "s"
+        },
+        "skills": [
+          "Lore (Any One)",
+          "Leadership"
+        ],
+        "talents": [
+          "Frightening",
+          "Iron Will",
+          "Schemer",
+          "Tower of Memories"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "zpFfSM8KuKcPvFiY",
+                "type": "option"
+              },
+              {
+                "id": "oJYvswIkIeCAIiQH",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Assortment of Animal Skulls",
+              "id": "zpFfSM8KuKcPvFiY",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Ceremonial Cloak and Garland",
+              "id": "oJYvswIkIeCAIiQH",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      }
+    },
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.Q7DHeoNP41ufncsZ]{Mindbenders}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    }
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796601399953,
+    "modifiedTime": 1796601399953,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "BNHzCvgSk2XNC8t3",
+  "sort": 0,
+  "_key": "!items!BNHzCvgSk2XNC8t3"
+}

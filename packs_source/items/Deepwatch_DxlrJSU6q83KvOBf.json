@@ -1,0 +1,296 @@
+{
+  "name": "Deepwatch",
+  "type": "careerPath",
+  "_id": "DxlrJSU6q83KvOBf",
+  "img": "modules/wfrp4e-core/icons/careers/miner-01.png",
+  "system": {
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.N02cjJdNWPdc4PUS]{Deepwatch}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "tiers": {
+      "TP6bNo1MkfSnhi6l": {
+        "level": 1,
+        "status": {
+          "standing": 3,
+          "tier": "b"
+        },
+        "skills": [
+          "Athletics",
+          "Climb",
+          "Dodge",
+          "Endurance",
+          "Evaluate",
+          "Melee (Any)",
+          "Navigation",
+          "Perception",
+          "Stealth (Underground)",
+          "Swim"
+        ],
+        "talents": [
+          "Orientation",
+          "Resistant (Disease)",
+          "Tenacious",
+          "Tunnel Fighter"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "ID1GhCXQt5jj2AdN",
+                "type": "option"
+              },
+              {
+                "id": "lEkFaGtMlDQcCY3U",
+                "type": "option"
+              },
+              {
+                "id": "PqmyJE8UJrevXr1z",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "ID1GhCXQt5jj2AdN",
+              "name": "Hand Weapon",
+              "documentId": "1zaqojk0Oq1m8vYv",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "lEkFaGtMlDQcCY3U",
+              "name": "Leather Jack",
+              "documentId": "OjcHE0VOGr1aRdy9",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Uniform",
+              "id": "PqmyJE8UJrevXr1z",
+              "idType": "id",
+              "documentId": "CB6cxxqy5vXcV6gf",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [
+          8
+        ],
+        "name": "Deepwatch Recruit"
+      },
+      "tU8RzS6tEaRknyPw": {
+        "level": 2,
+        "status": {
+          "standing": 5,
+          "tier": "b"
+        },
+        "skills": [
+          "Charm",
+          "Cool",
+          "Gossip",
+          "Outdoor Survival",
+          "Track",
+          "Secret Signs (Deepwatch)"
+        ],
+        "talents": [
+          "Night Vision",
+          "Enclosed Fighter",
+          "Scale Sheer Surface",
+          "Striding Gait (Rocky)"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "HJ1IJIKUXVA0tx2C",
+                "type": "option"
+              },
+              {
+                "id": "br8BumSzTVTFiOYT",
+                "type": "option"
+              },
+              {
+                "id": "HFqL1VY9defXgpBP",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "HJ1IJIKUXVA0tx2C",
+              "name": "Lantern",
+              "documentId": "mcJi9yqMFRJRkhJs",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "br8BumSzTVTFiOYT",
+              "name": "Lamp Oil",
+              "documentId": "Bal23aLiOmnht42h",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Map",
+              "id": "HFqL1VY9defXgpBP",
+              "idType": "id",
+              "documentId": "5PWRfQbGcYm4OnKP",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Deepwatch"
+      },
+      "5FS8V7A3aNgQ9i4i": {
+        "level": 3,
+        "status": {
+          "standing": 2,
+          "tier": "s"
+        },
+        "skills": [
+          "Entertain (Storytelling)",
+          "Haggle",
+          "Lore (Geology)",
+          "Set Trap"
+        ],
+        "talents": [
+          "Fearless (Monsters)",
+          "Hardy",
+          "Reaction Strike",
+          "Resistant (Poison)"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "v2WjIWhEr0f0Lv1m",
+                "type": "option"
+              },
+              {
+                "id": "WUeMMTiinaxlsl3F",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "v2WjIWhEr0f0Lv1m",
+              "name": "Plate Breastplate",
+              "documentId": "oBNXxRFPh1sOT4K2",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Plate Open Helm",
+              "id": "WUeMMTiinaxlsl3F",
+              "idType": "id",
+              "documentId": "TvUKzvXjc2VChuTT",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Deepwatch Adventurer"
+      },
+      "IyceiJ9xz0Wm2lm3": {
+        "level": 4,
+        "status": {
+          "standing": 5,
+          "tier": "s"
+        },
+        "skills": [
+          "Intuition",
+          "Leadership"
+        ],
+        "talents": [
+          "Combat Aware",
+          "Relentless",
+          "Robust",
+          "Strike Mighty Blow"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": [
+              {
+                "id": "HseDw8EHdUrRCqhx",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "HseDw8EHdUrRCqhx",
+              "name": "Subordinate Deepwatch",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Veteran Deepwatch"
+      }
+    },
+    "characteristics": {
+      "ws": 1,
+      "s": 1,
+      "i": 3,
+      "ag": 1,
+      "int": 4,
+      "wp": 2
+    },
+    "class": ""
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796600283660,
+    "modifiedTime": 1796601397485,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!DxlrJSU6q83KvOBf"
+}

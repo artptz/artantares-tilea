@@ -1,0 +1,67 @@
+{
+  "name": "Ornithopter",
+  "type": "trapping",
+  "_id": "MYyHa7esjtJKXaSG",
+  "img": "modules/wfrp4e-core/icons/equipment/animals_and_vehicles/cart.png",
+  "system": {
+    "description": {
+      "value": "<p>Originally invented by Daddallo of Verezzo, Ornithopters are a unique form of Tilean motivation. While the original model was built from bedsheets and salvaged bits of furniture, over the years these contraptions have become more and more elaborate with flapping canvas wings powered by foot stirrups, leaving the pilot’s arms free.</p><p>If you have one of these and the @UUID[Compendium.artantares-tilea.items.Item.MeXCAQ3wqJzX07X7]{Sail (Ornithopterist)} Skill, you count as having the @UUID[Compendium.wfrp4e-core.items.Item.EO05HX7jql0g605A]{Flight (30)} Trait. You may not use this Talent if you are Overencumbered.</p><p>If you @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#charging]{Charge}, @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#disengaging]{Disengage}, @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#fleeing]{Flee} or @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#running]{Sprint} while operating an Ornithopter, you must pass a <strong>Challenging (+0 SL) Ride (Ornithopter)</strong> Test or fall to the ground. Your enemies may try to attack your Ornithopter instead of you with a called shot by passing a <strong>Hard (-2 SL)</strong> <strong>Melee or Ranged</strong> Test. An Ornithopter has a Toughness of 2 and 6 Wounds. If your Ornithopter’s Wounds drop to zero, you @UUID[Compendium.wfrp4e-core.journals.JournalEntry.NS3YGlJQxwTggjRX.JournalEntryPage.bdfiyhEYtKs7irqc#falling]{fall} to the ground, but the falling distance is halved.</p><p>If you fall from the sky your Ornithopter is damaged, requiring at least a day of work, materials, a workplace, engineer’s tools and a successful <strong>Trade (Carpenter)</strong> Test to put your Ornithopter back into working condition. Should you fall from high altitude or into particularly perilous terrain, your Ornithopter may be completely destroyed at GMs choice.</p><p>Bolas, bows, elfbows, javelins, lassos, longbows, shortbows, slings, throwing spears, staff slings and whips may not be used while operating an Ornithopter because the contraption’s wings limit the movement of your arms.</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "quantity": {
+      "value": 1
+    },
+    "encumbrance": {
+      "value": 4
+    },
+    "price": {
+      "gc": 350,
+      "ss": null,
+      "bp": null
+    },
+    "availability": {
+      "value": "exotic"
+    },
+    "location": {
+      "value": ""
+    },
+    "damageToItem": {},
+    "equipped": {
+      "value": false
+    },
+    "qualities": {
+      "value": []
+    },
+    "flaws": {
+      "value": []
+    },
+    "trappingType": {},
+    "spellIngredient": {},
+    "test": {
+      "self": {},
+      "target": {}
+    }
+  },
+  "effects": [],
+  "folder": "QciA8aA3CROrICS3",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796485982877,
+    "modifiedTime": 1796487680337,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!MYyHa7esjtJKXaSG"
+}

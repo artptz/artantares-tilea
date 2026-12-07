@@ -1,0 +1,303 @@
+{
+  "name": "Shapeshifter",
+  "type": "careerPath",
+  "_id": "nzx21Wmlv6P4mwVZ",
+  "img": "modules/wfrp4e-core/icons/careers/hedge-witch-01.png",
+  "system": {
+    "class": "Peasants",
+    "characteristics": {
+      "t": null,
+      "i": 2,
+      "dex": null,
+      "int": 1,
+      "fel": null,
+      "wp": 1,
+      "ws": 1,
+      "s": 4,
+      "ag": 3
+    },
+    "tiers": {
+      "QreTSlhgK9IfwTJa": {
+        "name": "Shapeshifter Hedge Apprentice",
+        "level": 1,
+        "status": {
+          "standing": 2,
+          "tier": "b"
+        },
+        "skills": [
+          "Channelling (Magick)",
+          "Endurance",
+          "Charm Animal",
+          "Language (Magick)",
+          "Lore (Magic)",
+          "Melee (Brawling)",
+          "Outdoor Survival",
+          "Perception",
+          "Athletics",
+          "Stealth (Rural)"
+        ],
+        "talents": [
+          "Second Sight",
+          "Petty Magic",
+          "Rover",
+          "Read/Write"
+        ],
+        "incomeSkill": [
+          6
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "Fw7CzKzmunVC9b2k",
+                "type": "option"
+              },
+              {
+                "id": "Px8QuWHQhwBFs3aR",
+                "type": "option"
+              },
+              {
+                "id": "VX5a7UBIEQvOhFbq",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "1d10 Lucky Charms",
+              "id": "Fw7CzKzmunVC9b2k",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Px8QuWHQhwBFs3aR",
+              "name": "Quarterstaff",
+              "documentId": "Compendium.wfrp4e-core.items.Item.GkeMJrsqxQIek1xK",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "VX5a7UBIEQvOhFbq",
+              "name": "Backpack",
+              "documentId": "Compendium.wfrp4e-core.items.Item.kJziKlct30lfAiYA",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "7LERztK8LMIMwo4l": {
+        "name": "Shapeshifter",
+        "level": 2,
+        "status": {
+          "standing": 4,
+          "tier": "b"
+        },
+        "skills": [
+          "Cool",
+          "Animal Care",
+          "Heal",
+          "Lore (Beasts)",
+          "Intuition",
+          "Trade (Herbalist)"
+        ],
+        "talents": [
+          "Aethyric Attunement",
+          "Acute Sense (Any One)",
+          "Arcane Magic (Way of the Body)",
+          "Sixth Sense"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "qYoeIyHv5UjIMpdq",
+                "type": "option"
+              },
+              {
+                "id": "EgaXg1PaH99r1Fn1",
+                "type": "option"
+              },
+              {
+                "id": "Yv4iZFCtaThIu7Bd",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "qYoeIyHv5UjIMpdq",
+              "name": "Antitoxin Kit",
+              "documentId": "Compendium.wfrp4e-core.items.Item.hhImniNwHKmcC6FK",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "EgaXg1PaH99r1Fn1",
+              "name": "Healing Poultice",
+              "documentId": "Compendium.wfrp4e-core.items.Item.s2lBWQFQt6M5Pngb",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Yv4iZFCtaThIu7Bd",
+              "name": "Trade Tools (Herbalist)",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "MvMAvys9IhMIgNqX": {
+        "name": "Master Shapeshifter",
+        "level": 3,
+        "status": {
+          "standing": 2,
+          "tier": "s"
+        },
+        "skills": [
+          "Navigation",
+          "Research",
+          "Ride (Horse)",
+          "Track"
+        ],
+        "talents": [
+          "Instinctive Diction",
+          "Fast Hands",
+          "Magical Sense",
+          "Tenacious"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "QB9s5T1nI2O9aO1y",
+                "type": "option"
+              },
+              {
+                "id": "GSgPThMGW6Ir6UQL",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Isolated Hut",
+              "id": "QB9s5T1nI2O9aO1y",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Apprentice",
+              "id": "GSgPThMGW6Ir6UQL",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "fa7YavtVsSc8QI7Q": {
+        "name": "Shapeshifter Warlock",
+        "level": 4,
+        "status": {
+          "standing": 5,
+          "tier": "s"
+        },
+        "skills": [
+          "Lore (Any One)",
+          "Leadership"
+        ],
+        "talents": [
+          "Frightening",
+          "Hardy",
+          "Resistant (Disease)",
+          "Sharp"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "zpFfSM8KuKcPvFiY",
+                "type": "option"
+              },
+              {
+                "id": "oJYvswIkIeCAIiQH",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Assortment of Animal Skulls",
+              "id": "zpFfSM8KuKcPvFiY",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Ceremonial Cloak and Garland",
+              "id": "oJYvswIkIeCAIiQH",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      }
+    },
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.EG4K2N7DeHuObYwW]{Shapeshifters}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    }
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796601397365,
+    "modifiedTime": 1796601397485,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!nzx21Wmlv6P4mwVZ"
+}

@@ -1,0 +1,321 @@
+{
+  "name": "Priest of Morr",
+  "type": "careerPath",
+  "_id": "YVAxP65c3qf84gVr",
+  "img": "modules/wfrp4e-core/icons/careers/priest-01.png",
+  "system": {
+    "class": "Academics",
+    "characteristics": {
+      "t": 1,
+      "ag": 1,
+      "wp": 1,
+      "fel": 2,
+      "int": 3,
+      "i": 4
+    },
+    "tiers": {
+      "u2DMz1B0DyUHBi6Z": {
+        "name": "Initiate of the Raven",
+        "level": 1,
+        "status": {
+          "standing": 2,
+          "tier": "b"
+        },
+        "skills": [
+          "Athletics",
+          "Cool",
+          "Endurance",
+          "Intuition",
+          "Lore (Theology)",
+          "Perception",
+          "Pray",
+          "Research",
+          "Lore (Undead)",
+          "Stealth (Underground)"
+        ],
+        "talents": [
+          "Bless (Morr)",
+          "Holy Visions",
+          "Read/Write",
+          "Coolheaded"
+        ],
+        "incomeSkill": [
+          6
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "dK8Hi6rSu0esIpzB",
+                "type": "option"
+              },
+              {
+                "id": "GKxcjJgPPCCipptC",
+                "type": "option"
+              },
+              {
+                "id": "j8YnyiFhTMlbgN4u",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "dK8Hi6rSu0esIpzB",
+              "name": "Religious Symbol",
+              "documentId": "Compendium.wfrp4e-core.items.Item.hEr7pIXzUCHOXZIX",
+              "diff": {},
+              "idType": "uuid",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "GKxcjJgPPCCipptC",
+              "name": "Robes",
+              "documentId": "Compendium.wfrp4e-core.items.Item.EDnMXoxQTU4TMrRV",
+              "diff": {},
+              "idType": "uuid",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Spade",
+              "id": "j8YnyiFhTMlbgN4u",
+              "idType": "id",
+              "documentId": "VakWbquag1kV5WtT",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "AtWEBwIobFnhbQy7": {
+        "name": "Priest of Morr",
+        "level": 2,
+        "status": {
+          "standing": 1,
+          "tier": "s"
+        },
+        "skills": [
+          "Art (Engraving)",
+          "Augury",
+          "Heal",
+          "Intimidate",
+          "Melee (Polearm)",
+          "Trade (Embalmer or Stonemason)"
+        ],
+        "talents": [
+          "Menacing",
+          "Etiquette (Cultists)",
+          "Invoke (Morr)",
+          "Sixth Sense"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "6ANYlKgQXXbRgryD",
+                "type": "option"
+              },
+              {
+                "id": "lnAG1QfF8XGv1yyP",
+                "type": "option"
+              },
+              {
+                "id": "tpxd1NMmrXJZBg07",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "6ANYlKgQXXbRgryD",
+              "name": "Book (The Book of Doorways)",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "lnAG1QfF8XGv1yyP",
+              "name": "Ceremonial Robes",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Scythe",
+              "id": "tpxd1NMmrXJZBg07",
+              "idType": "id",
+              "documentId": "bZnb5DqMteotvGU6",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "lfRarot8alDa1WjG": {
+        "name": "High Priest of Morr",
+        "level": 3,
+        "status": {
+          "standing": 1,
+          "tier": "g"
+        },
+        "skills": [
+          "Entertain (Speeches)",
+          "Leadership",
+          "Lore (Dreams)",
+          "Ride (Horse)"
+        ],
+        "talents": [
+          "Hatred (Undead)",
+          "Impassioned Zeal",
+          "Strong-minded",
+          "Night Vision"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "7qsfrDcXffvHYQB6",
+                "type": "option"
+              },
+              {
+                "id": "hh8nJRjCTSPjMPao",
+                "type": "option"
+              },
+              {
+                "id": "BsQnwYB4DV6ksMir",
+                "type": "option"
+              },
+              {
+                "id": "gF8GGnyadS8oCHej",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Quality Robes",
+              "id": "7qsfrDcXffvHYQB6",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Religious Relic",
+              "id": "hh8nJRjCTSPjMPao",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Subordinate Priests",
+              "id": "BsQnwYB4DV6ksMir",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Temple",
+              "id": "gF8GGnyadS8oCHej",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "UptqmlN6znCIOxNW": {
+        "name": "Lector of the Shroud",
+        "level": 4,
+        "status": {
+          "standing": 4,
+          "tier": "g"
+        },
+        "skills": [
+          "Language (Any One)",
+          "Lore (Politics)"
+        ],
+        "talents": [
+          "Master Orator",
+          "Pure Soul",
+          "Resistant (Disease)",
+          "Savant (Undead)"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "hvLShD7ditlYPRwW",
+                "type": "option"
+              },
+              {
+                "id": "BhNOeNPyxBztQaQ3",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Library (Theology)",
+              "id": "hvLShD7ditlYPRwW",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Subordinate High Priests",
+              "id": "BhNOeNPyxBztQaQ3",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      }
+    },
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.P5FTMGio80qzBJj2]{Priest of Morr}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    }
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796600670044,
+    "modifiedTime": 1796601397486,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 500000,
+  "_key": "!items!YVAxP65c3qf84gVr"
+}

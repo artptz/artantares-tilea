@@ -1,0 +1,346 @@
+{
+  "name": "Cabriolet Driver",
+  "type": "careerPath",
+  "_id": "Ux9FSQnhjiLFjGVu",
+  "img": "modules/wfrp4e-core/icons/careers/coachman-01.png",
+  "system": {
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.ODuc2t27Pe7Q4uSo]{Cabriolet Driver}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "tiers": {
+      "VV9cCkTiPcEdiEju": {
+        "level": 1,
+        "status": {
+          "standing": 3,
+          "tier": "b"
+        },
+        "skills": [
+          "Athletics",
+          "Charm",
+          "Consume Alcohol",
+          "Endurance",
+          "Gossip",
+          "Haggle",
+          "Lore (Local)",
+          "Navigation",
+          "Perception",
+          "Stealth (Urban)"
+        ],
+        "talents": [
+          "Fleet Footed",
+          "Sprinter",
+          "Sturdy",
+          "Tenacious"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "X7ahIGWwEXAQLMQf",
+                "type": "option"
+              },
+              {
+                "id": "Mr8KDEZZCRVQjSX0",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "X7ahIGWwEXAQLMQf",
+              "name": "Hand-held Cart",
+              "documentId": "oxZ02e5bphR9xHVu",
+              "diff": {
+                "name": "Hand-held Cart",
+                "flags": {
+                  "core": {}
+                },
+                "effects": [],
+                "img": "modules/wfrp4e-core/icons/equipment/animals_and_vehicles/cart.png",
+                "type": "container",
+                "dereferenced": true,
+                "system": {
+                  "description": {
+                    "value": "<p>One driver and one draft animal required.</p>"
+                  },
+                  "gmdescription": {
+                    "value": ""
+                  },
+                  "quantity": {
+                    "value": 1
+                  },
+                  "encumbrance": {
+                    "value": 0
+                  },
+                  "price": {
+                    "gc": 20,
+                    "ss": 0,
+                    "bp": 0
+                  },
+                  "availability": {
+                    "value": "common"
+                  },
+                  "location": {
+                    "value": ""
+                  },
+                  "wearable": {
+                    "value": false
+                  },
+                  "carries": {
+                    "value": 25
+                  },
+                  "countEnc": {
+                    "value": false
+                  },
+                  "damageToItem": {
+                    "value": null,
+                    "shield": null
+                  },
+                  "equipped": {
+                    "value": false
+                  }
+                }
+              },
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "Mr8KDEZZCRVQjSX0",
+              "name": "Shoes",
+              "documentId": "kCL3RKzIiGImZVZa",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [
+          0
+        ],
+        "name": "Cabriolet Runner"
+      },
+      "zTRaEWLK2sAXM7GZ": {
+        "level": 2,
+        "status": {
+          "standing": 5,
+          "tier": "b"
+        },
+        "skills": [
+          "Animal Care",
+          "Charm Animal",
+          "Drive",
+          "Melee (Flail)",
+          "Lore (History)",
+          "Ride (Horse)"
+        ],
+        "talents": [
+          "Animal Affinity",
+          "Crack the Whip",
+          "Etiquette (Guilder)",
+          "Orientation"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "mKfUH38maXLohaaw",
+                "type": "option"
+              },
+              {
+                "id": "s4l32DLYf5fXy041",
+                "type": "option"
+              },
+              {
+                "id": "BJg24e7j7JeZgA0z",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "mKfUH38maXLohaaw",
+              "name": "Cabriolet Cart",
+              "documentId": "oxZ02e5bphR9xHVu",
+              "diff": {
+                "name": "Cabriolet Cart",
+                "flags": {
+                  "core": {}
+                },
+                "effects": [],
+                "img": "modules/wfrp4e-core/icons/equipment/animals_and_vehicles/cart.png",
+                "type": "container",
+                "dereferenced": true,
+                "system": {
+                  "description": {
+                    "value": "<p>One driver and one draft animal required.</p>"
+                  },
+                  "gmdescription": {
+                    "value": ""
+                  },
+                  "quantity": {
+                    "value": 1
+                  },
+                  "encumbrance": {
+                    "value": 0
+                  },
+                  "price": {
+                    "gc": 20,
+                    "ss": 0,
+                    "bp": 0
+                  },
+                  "availability": {
+                    "value": "common"
+                  },
+                  "location": {
+                    "value": ""
+                  },
+                  "wearable": {
+                    "value": false
+                  },
+                  "carries": {
+                    "value": 25
+                  },
+                  "countEnc": {
+                    "value": false
+                  },
+                  "damageToItem": {
+                    "value": null,
+                    "shield": null
+                  },
+                  "equipped": {
+                    "value": false
+                  }
+                }
+              },
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "s4l32DLYf5fXy041",
+              "name": "Draught Horse",
+              "documentId": "94SiNp9Iqq6HiOsG",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Whip",
+              "id": "BJg24e7j7JeZgA0z",
+              "idType": "id",
+              "documentId": "xiOYNJcfqPselfwT",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        },
+        "incomeSkill": [
+          2
+        ],
+        "name": "Cabriolet Driver"
+      },
+      "sHWW4Tic70Orz3z0": {
+        "level": 3,
+        "status": {
+          "standing": 1,
+          "tier": "s"
+        },
+        "skills": [
+          "Animal Training (Horse)",
+          "Bribery",
+          "Language (Any One)",
+          "Lore (Heraldry)"
+        ],
+        "talents": [
+          "Gregarious",
+          "Read/Write",
+          "Seasoned Traveller",
+          "Suave"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": []
+          },
+          "options": [],
+          "script": ""
+        },
+        "incomeSkill": [],
+        "name": "Master Guide"
+      },
+      "SF9Idir5fsWJiHKU": {
+        "level": 4,
+        "status": {
+          "standing": 4,
+          "tier": "s"
+        },
+        "skills": [
+          "Intuition",
+          "Leadership"
+        ],
+        "talents": [
+          "Briber",
+          "Dealmaker",
+          "Iron Will",
+          "Schemer"
+        ],
+        "trappings": {
+          "structure": {
+            "type": "or",
+            "id": "root",
+            "options": []
+          },
+          "options": [],
+          "script": ""
+        },
+        "incomeSkill": [
+          0
+        ],
+        "name": "Guildmaster"
+      }
+    },
+    "characteristics": {
+      "ws": 2,
+      "i": 1,
+      "ag": 1,
+      "int": 4,
+      "wp": 3,
+      "fel": 1
+    },
+    "class": ""
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796489766533,
+    "modifiedTime": 1796601397483,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!Ux9FSQnhjiLFjGVu"
+}

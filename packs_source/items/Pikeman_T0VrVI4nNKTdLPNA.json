@@ -1,0 +1,375 @@
+{
+  "name": "Pikeman",
+  "type": "careerPath",
+  "_id": "T0VrVI4nNKTdLPNA",
+  "img": "modules/wfrp4e-core/icons/careers/soldier-01.png",
+  "system": {
+    "class": "Warriors",
+    "characteristics": {
+      "ws": 1,
+      "s": 1,
+      "t": 1,
+      "i": 2,
+      "wp": 3,
+      "fel": 4
+    },
+    "tiers": {
+      "EhIolRLkPSsRoRLl": {
+        "name": "Recruit",
+        "level": 1,
+        "status": {
+          "standing": 5,
+          "tier": "b"
+        },
+        "skills": [
+          "Athletics",
+          "Climb",
+          "Consume Alcohol",
+          "Dodge",
+          "Endurance",
+          "Gamble",
+          "Language (Battle)",
+          "Language (Tilean)",
+          "Melee (Basic)",
+          "Melee (Polearm)"
+        ],
+        "talents": [
+          "Drilled",
+          "Reaction Strike",
+          "Very Strong",
+          "Warrior Born"
+        ],
+        "incomeSkill": [
+          9
+        ],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "OAnWXtK2tZY0WBTs",
+                "type": "option"
+              },
+              {
+                "id": "7bceaPOrtB4gCb4r",
+                "type": "option"
+              },
+              {
+                "id": "QeeV6lP4uXIxMIvx",
+                "type": "option"
+              },
+              {
+                "id": "SNRIC32LKRE0YZyv",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "name": "Leather Breastplate",
+              "id": "OAnWXtK2tZY0WBTs",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "7bceaPOrtB4gCb4r",
+              "name": "Leather Skullcap",
+              "documentId": "Compendium.wfrp4e-archives3.items.Item.hxQoiTN13paenudw",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "QeeV6lP4uXIxMIvx",
+              "name": "Pike",
+              "documentId": "Compendium.wfrp4e-core.items.Item.Bda4Wvnlt3q5zkKC",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Uniform in Unit Colours",
+              "id": "SNRIC32LKRE0YZyv",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "TkIHEyN4Ndet5JX1": {
+        "name": "Pikeman",
+        "level": 2,
+        "status": {
+          "standing": 1,
+          "tier": "s"
+        },
+        "skills": [
+          "Cool",
+          "Gossip",
+          "Heal",
+          "Intimidate",
+          "Lore (Warfare)",
+          "Outdoor Survival"
+        ],
+        "talents": [
+          "Diceman",
+          "Enclosed Fighter",
+          "Etiquette  (Mercenaries)",
+          "Fearless (Cavalry)"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "hKM5pNgJTbN1PzJU",
+                "type": "option"
+              },
+              {
+                "id": "8vO2zFilDCnEbF0v",
+                "type": "option"
+              },
+              {
+                "id": "V5euqVMnrZhYE5Mm",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "hKM5pNgJTbN1PzJU",
+              "name": "Dice",
+              "documentId": "Compendium.wfrp4e-core.items.Item.eZN8HuDV0OnjIWM9",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "8vO2zFilDCnEbF0v",
+              "name": "Mail Coat",
+              "documentId": "Compendium.wfrp4e-core.items.Item.i76oPVM2eFEs5IBh",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "V5euqVMnrZhYE5Mm",
+              "name": "Open Helm",
+              "documentId": "Compendium.wfrp4e-archives3.items.Item.blkgmuhr7oC0siMZ",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "CaKGc16UUiVO9NJY": {
+        "name": "File Leader",
+        "level": 3,
+        "status": {
+          "standing": 4,
+          "tier": "s"
+        },
+        "skills": [
+          "Haggle",
+          "Intuition",
+          "Leadership",
+          "Perception"
+        ],
+        "talents": [
+          "Combat Aware",
+          "Combat Reflexes",
+          "Field Dressing",
+          "Robust"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "13oEok5ckpUsLNsU",
+                "type": "option"
+              },
+              {
+                "id": "udhicUms30iBMLmB",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "item",
+              "id": "13oEok5ckpUsLNsU",
+              "name": "Plate Breastplate",
+              "documentId": "Compendium.wfrp4e-core.items.Item.oBNXxRFPh1sOT4K2",
+              "idType": "uuid",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "name": "Sash of Rank",
+              "id": "udhicUms30iBMLmB",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      },
+      "gCnCMl8nQVDdgsFj": {
+        "name": "Banner Captain",
+        "level": 4,
+        "status": {
+          "standing": 1,
+          "tier": "g"
+        },
+        "skills": [
+          "Lore (Law)",
+          "Ride (Horse)"
+        ],
+        "talents": [
+          "Inspiring",
+          "Unshakable",
+          "Very Resilient",
+          "War Leader"
+        ],
+        "incomeSkill": [],
+        "trappings": {
+          "structure": {
+            "type": "and",
+            "id": "root",
+            "options": [
+              {
+                "id": "YY7gjDWtq8dKHuUY",
+                "type": "option"
+              },
+              {
+                "id": "LGfTkBtfIpPNOYi7",
+                "type": "option"
+              },
+              {
+                "id": "7tc9J8pSmy2NAqQx",
+                "type": "option"
+              },
+              {
+                "id": "qugU5tfTVUZ8GI78",
+                "type": "option"
+              },
+              {
+                "id": "6iU8GJ8tgjNZ9VJ0",
+                "type": "option"
+              },
+              {
+                "id": "sEhPuC8O6sOxkERG",
+                "type": "option"
+              },
+              {
+                "id": "yxAmYFrbGwRPedf7",
+                "type": "option"
+              }
+            ]
+          },
+          "options": [
+            {
+              "type": "placeholder",
+              "id": "YY7gjDWtq8dKHuUY",
+              "name": "Baton of Rank",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "LGfTkBtfIpPNOYi7",
+              "name": "Banner-Bearer",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "7tc9J8pSmy2NAqQx",
+              "name": "Light Warhorse",
+              "documentId": "Compendium.wfrp4e-core.items.Item.pXDWUzKhyW83rBHB",
+              "diff": {},
+              "idType": "uuid",
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "qugU5tfTVUZ8GI78",
+              "name": "Quality Uniform",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "placeholder",
+              "id": "6iU8GJ8tgjNZ9VJ0",
+              "name": "Unit Banner",
+              "diff": {},
+              "filters": []
+            },
+            {
+              "type": "item",
+              "id": "sEhPuC8O6sOxkERG",
+              "name": "Plate Bracers",
+              "documentId": "oW7wSkl4JMb5sBH8",
+              "diff": {},
+              "idType": "id",
+              "filters": []
+            },
+            {
+              "type": "item",
+              "name": "Plate Leggings",
+              "id": "yxAmYFrbGwRPedf7",
+              "idType": "id",
+              "documentId": "bY6M9XxbqmFmqpA8",
+              "diff": {},
+              "filters": []
+            }
+          ],
+          "script": ""
+        }
+      }
+    },
+    "description": {
+      "value": "<p>@UUID[Compendium.artantares-tilea.journals.JournalEntry.jmXuGbIxVLPCaY9F.JournalEntryPage.mGMZSWoJnbnRze1h]{Pikeman}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    }
+  },
+  "effects": [],
+  "folder": "bjZ3KYZYuvnDRoQ5",
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.369",
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "createdTime": 1796488483632,
+    "modifiedTime": 1796601397486,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 700000,
+  "_key": "!items!T0VrVI4nNKTdLPNA"
+}

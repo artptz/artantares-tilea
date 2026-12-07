@@ -1,0 +1,54 @@
+{
+  "_id": "MeXCAQ3wqJzX07X7",
+  "name": "Sail (Ornithopters)",
+  "type": "skill",
+  "img": "modules/wfrp4e-core/icons/skills/basic-skill-ag.png",
+  "effects": [],
+  "folder": "gau7OHMfhUsoOA1E",
+  "flags": {
+    "_sheetTab": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p>You are trained with piloting strange flying machines known as @UUID[Compendium.artantares-tilea.items.Item.MYyHa7esjtJKXaSG]{Ornithopters}. You may use any Ornithopter without penalty.</p><p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.DLrOPZtVMLgSyxaj caption=false]{Sail}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "advanced": {
+      "value": "bsc"
+    },
+    "grouped": {
+      "value": "isSpec"
+    },
+    "characteristic": {
+      "value": "ag"
+    },
+    "advances": {
+      "value": 0,
+      "costModifier": 0,
+      "force": false
+    },
+    "modifier": {
+      "value": 0
+    },
+    "total": {}
+  },
+  "_stats": {
+    "systemId": "wfrp4e",
+    "systemVersion": "10.2.1",
+    "coreVersion": "14.369",
+    "createdTime": 1796486899335,
+    "modifiedTime": 1796487987827,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "sort": 200000,
+  "_key": "!items!MeXCAQ3wqJzX07X7"
+}

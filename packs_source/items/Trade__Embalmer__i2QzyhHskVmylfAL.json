@@ -1,0 +1,52 @@
+{
+  "name": "Trade (Embalmer)",
+  "type": "skill",
+  "img": "modules/wfrp4e-core/icons/skills/adv-skill-dex.png",
+  "effects": [],
+  "folder": "gau7OHMfhUsoOA1E",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>@Embed[Compendium.wfrp4e-core.journals.6zOdTLv3YeYeJ4hR.JournalEntryPage.jmFSm7UvmHEq52iu caption=false]{Trade}</p>"
+    },
+    "gmdescription": {
+      "value": ""
+    },
+    "advanced": {
+      "value": "adv"
+    },
+    "grouped": {
+      "value": "isSpec"
+    },
+    "characteristic": {
+      "value": "dex"
+    },
+    "advances": {
+      "value": 0,
+      "costModifier": 0,
+      "force": false
+    },
+    "modifier": {
+      "value": 0
+    },
+    "total": {}
+  },
+  "_stats": {
+    "systemId": "wfrp4e",
+    "systemVersion": "10.1.2",
+    "coreVersion": "14.369",
+    "createdTime": 1795431565341,
+    "modifiedTime": 1796486899403,
+    "lastModifiedBy": "XtBZYPNGm0g6PJIk",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "XtBZYPNGm0g6PJIk": 3
+  },
+  "_id": "i2QzyhHskVmylfAL",
+  "sort": 400000,
+  "_key": "!items!i2QzyhHskVmylfAL"
+}
