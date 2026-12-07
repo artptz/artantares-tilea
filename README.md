@@ -33,9 +33,10 @@ The module can also be installed by downloading a release from the [GitHub Relea
 
 - **0.1.0** — Initialized version with compendia, scenes, tables, custom lores
 - **0.1.1** — Added tilean subspecies and city state traits
+- **0.1.2** — Added career items
 
 ## Authors & references
 
 - **Module:** Antares (https://discord.com/users/763872989107322910).
-- **Source Material:** Alexander Bateman (tilea.project@gmail.com).
-- **Maps:** Plan Janusza (https://www.deviantart.com/planjanusza)
+- **Source Material:** Alexander Bateman (tilea.project@gmail.com, https://discord.com/users/419921779134562304).
+- **Maps:** Plan Janusza (https://www.deviantart.com/planjanusza), Kartografia Niepraktyczna (https://www.deviantart.com/mapyniepraktyczne)
