@@ -35,6 +35,7 @@ The module can also be installed by downloading a release from the [GitHub Relea
 - **0.1.1** — Added tilean subspecies and city state traits
 - **0.1.2** — Added career items
 - **0.1.3** — Added career replacements
+- **1.0.0** — Release v1.0.0
 
 ## Authors & references
 
