@@ -2,7 +2,7 @@
   "id": "artantares-tilea",
   "title": "Antares | Tilea [WFRP4E/5E]",
   "description": "Homebrew module for WFRP 4E/5E Inspired by Spears of the Maiden (WFRP 2E). Maps by Plan Janusza and Kartografia Niepraktyczna.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
